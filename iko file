@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yotam David Iko | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Yotam Portfolio</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Yotam David Iko</h2>
+            <h3>Software Engineer & AI Enthusiast</h3>
+            <p>
+                Passionate about software development, artificial intelligence,
+                data analysis, and solving real-world problems through technology.
+            </p>
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a motivated and detail-oriented Computer Science and Statistics undergraduate
+            with experience in software development, AI evaluation, data annotation,
+            Python programming, and web development.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <div class="skills-container">
+            <span>Python</span>
+            <span>JavaScript</span>
+            <span>Java</span>
+            <span>C++</span>
+            <span>SQL</span>
+            <span>HTML/CSS</span>
+            <span>AI Evaluation</span>
+            <span>Data Analysis</span>
+            <span>Web Development</span>
+            <span>API Integration</span>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Work Experience</h2>
+
+        <div class="card">
+            <h3>Data Annotation & Programmer</h3>
+            <p><strong>Handshake AI</strong> | Jan 2024 – May 2026</p>
+            <p>
+                Evaluated information for quality and accuracy, used AI tools,
+                conducted research, and collaborated with teams on technical tasks.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>ICT Assistant</h3>
+            <p><strong>School ICT</strong> | Jul 2022 – Jan 2025</p>
+            <p>
+                Provided technical support, handled records, and assisted with ICT operations.
+            </p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="card">
+            <h3>B.Sc. Computer Science & Statistics</h3>
+            <p>University of Nigeria, Nsukka</p>
+            <p>Expected Graduation: 2027</p>
+            <p>CGPA: 4.2 / 5.0</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive personal portfolio website built with HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Research & Evaluation</h3>
+            <p>Worked on AI evaluation and data annotation tasks to improve accuracy and performance.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: ikoagambe@gmail.com</p>
+        <p>Phone: 091-142-29875</p>
+        <p>GitHub: yotamiko</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Yotam David Iko | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
